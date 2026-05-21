@@ -1,18 +1,17 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%20there,%20I'm%20Eng.%20Abdulrahman!&fontSize=40&animation=fadeIn" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=timeGradient&height=200&section=header&text=Hi%20there,%20I'm%20%20Abdulrahman!&fontSize=40&animation=fadeIn" width="100%" />
 </div>
 
-<h3 align="center">Full Stack Developer | Building Scalable Web & Desktop Applications 🚀</h3>
+<h3 align="center">Software Engineer | Building Scalable Web & Desktop Applications. Turning complex problems into elegant code</h3>
 
 ---
 
 ### 👨‍💻 About Me
 
-- 🔭 I’m currently working on **Advanced Web & Desktop Applications** (like EduVoo).
 - 🌱 I’m currently exploring deeper into **System Architecture and Performance Optimization**.
 - 💡 I love building solutions from scratch using robust backend architectures and reactive frontends.
 - 💬 Ask me about **Laravel, Node.js, Vue.js, and Livewire**.
-- 📫 How to reach me: **[Add your email here]**
+- 📫 How to reach me: **abdulrahmann.me@gmail.com**
 
 ---
 
